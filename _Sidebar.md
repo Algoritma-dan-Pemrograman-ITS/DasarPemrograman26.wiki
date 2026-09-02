@@ -1,4 +1,4 @@
-**[Home](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman/wiki)**
+**[Home](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki)**
 
 **Kelas Reguler**
 - **[Modul 0: Pengenalan Pemrograman](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-0:-Pengenalan-Pemrograman)**
