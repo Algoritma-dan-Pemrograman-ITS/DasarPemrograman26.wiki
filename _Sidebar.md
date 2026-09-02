@@ -5,7 +5,7 @@
 - **[Modul 1: Percabangan](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-1:-Percabangan)**
 - **[Modul 2: Perulangan, Array, String](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-2:-Perulangan,-Array,-dan-String)**
 - **[Modul 3: Fungsi dan Rekursi](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-3:-Fungsi-dan-Rekursi)**
-- **[Modul 4.1: Pointer dan Struct](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-4:-Pointer-dan-Struct)**
+- **[Modul 4.1: Pointer dan Struct](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman/wiki/Modul-4.1:-Pointer-dan-Struct)**
 - **[Modul 4.2: Algoritma Sorting dan Searching](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-5:-Algoritma-Sorting-dan-Searching)**
 - **[Modul X: Materi Tambahan](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-X:-Materi-Tambahan)**
 
