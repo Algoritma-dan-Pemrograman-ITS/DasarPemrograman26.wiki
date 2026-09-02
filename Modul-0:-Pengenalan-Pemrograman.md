@@ -75,7 +75,7 @@ Jika mengeluarkan error, maka perlu ditambah alamat directory dari compiler ke d
 - Di dalam `User variables`, edit variabel `Path`.
 - Pilih `New` dan tambahkan destinasi directory folder MingW yang sudah kamu install. Jika kamu tidak mengubah directory tujuannya di installer, maka isi `C:\MingW\bin`. Jika diubah, maka tambahkan `\bin` setelah directory yang kamu ganti.
 
-Untuk mengikuti praktikum, kalian bisa menginstall IDE. Apa itu IDE? Sederhananya, IDE atau Intregated Development Environment adalah aplikasi editor kode yang menyertakan compiler. Berikut adalah salah satu IDE yang bisa kalian pilih.
+Untuk mengikuti **praktikum**, kalian bisa menginstall IDE. Apa itu IDE? Sederhananya, IDE atau Intregated Development Environment adalah aplikasi editor kode yang menyertakan compiler. Berikut adalah salah satu IDE yang bisa kalian pilih.
 
 - [DevC++](https://www.bloodshed.net/download.html)
 - [CodeBlocks](http://www.codeblocks.org/downloads)
