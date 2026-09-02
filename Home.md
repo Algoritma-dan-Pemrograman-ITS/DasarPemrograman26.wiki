@@ -1,4 +1,4 @@
-## Modul Dasar Pemrograman 2024
+## Modul Dasar Pemrograman 2026
 Modul ini disusun oleh Asisten Dasar Pemrograman 2019 dan Asisten Dasar Pemrograman 2020 sebagai penunjang kegiatan Sesi Lab dan Praktikum mata kuliah Dasar Pemrograman - Teknik Informatika ITS.
 
 ## Daftar Modul dan Materi
