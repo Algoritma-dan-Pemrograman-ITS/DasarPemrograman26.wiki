@@ -607,14 +607,7 @@ Hal yang perlu diperhatikan ketika mendapatkan TLE:
 
 ## 7. Wrong Answer (WA)
 
-Wrong Answer terjadi ketika program:
-
-```text
-Berhasil Compile     ✅
-Berhasil Dijalankan  ✅
-Selesai Tepat Waktu  ✅
-Menghasilkan Output  ✅
-Jawabannya Salah     ❌
+Wrong Answer terjadi ketika program berhasil compile, selesai tepat waktu, menghasilkan output, tetapi jawaban yang diberikan salah.
 ```
 
 Contoh soal:
