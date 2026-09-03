@@ -7,7 +7,7 @@
 - [Operator Kondisional](#operator-kondisional--)
 - [Operator Koma](#operator-koma-)
 - [Operator Subscript](#operator-subscript-)
-- [Tips Debugging](#Tips-Debugging-(Mengenal-Error-dan-Verdict-pada-DOMjudge))
+- [Tips Debugging](#Tips-Debugging-Mengenal-Error-dan-Verdict-pada-DOMjudge)
 
 # Operator Bitwise
 
