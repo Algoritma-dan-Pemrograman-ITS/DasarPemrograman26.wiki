@@ -1060,6 +1060,6 @@ Therefore, DOMjudge verdicts should be used as an **initial clue for finding pro
 
 ---
 
-[[https://usaco.guide/general/debugging-checklist](https://usaco.guide/general/debugging-checklist)](https://usaco.guide/general/debugging-checklist](https://usaco.guide/general/debugging-checklist))
+[https://usaco.guide/general/debugging-checklist](https://usaco.guide/general/debugging-checklist)
 
 [< Back to Table of Contents](#daftar-isi)
