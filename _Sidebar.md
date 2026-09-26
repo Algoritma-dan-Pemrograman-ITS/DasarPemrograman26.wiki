@@ -18,6 +18,14 @@
 - **[Module 4.2: Sorting and Searching Algorithms](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Module-4.2:-Sorting-and-Searching-Algorithms)**
 - **[Module X: Additional Materials](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Module-X:-Additional-Materials)**
 
+**Kelas RPL**
+- **[Modul 0: Cara Belajar, Debugging, dan Problem Solving](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/RPL-Modul-0:-Cara-Belajar,-Debugging,-dan-Problem-Solving)**
+- **[Modul 1: Percabangan](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/RPL-Modul-1:-Percabangan)**
+- **[Modul 2: Perulangan, Array, String](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/RPL-Modul-2:-Perulangan,-Array,-dan-String)**
+- **[Modul 3: Fungsi dan Rekursi](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/RPL-Modul-3:-Fungsi-dan-Rekursi)**
+- **[Modul 4.1: Pointer dan Struct](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/RPL-Modul-4.1:-Pointer-dan-Struct)**
+- **[Modul 4.2: Sorting dan Searching](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/RPL-Modul-4.2:-Sorting-dan-Searching)**
+
 **Kelas RKA**
 - **[Modul 0: Pengenalan Pemrograman Python](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-0:-Pengenalan-Pemrograman-Python)**
 - **[Modul 1: Percabangan](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-1:-Percabangan-Python)**
