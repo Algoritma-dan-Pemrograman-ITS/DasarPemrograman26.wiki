@@ -1,4 +1,4 @@
-> Materi dasar bahasa C (variabel, tipe data, *input*/*output*, operator) tetap dapat dibaca di [Modul 0: Pengenalan Pemrograman (reguler)](Modul-0:-Pengenalan-Pemrograman).
+> Materi dasar bahasa C (variabel, tipe data, *input*/*output*, operator) tetap dapat dibaca di [Modul 0: Pengenalan Pemrograman (reguler)](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-0:-Pengenalan-Pemrograman).
 
 ## Daftar Isi
 - [Tentang Modul Ini](#tentang-modul-ini)
