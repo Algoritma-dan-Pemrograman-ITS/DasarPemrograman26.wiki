@@ -14,8 +14,6 @@
  - [Tujuh Langkah Problem Solving](#tujuh-langkah-problem-solving)
  - [Contoh Singkat: Tarif Parkir](#contoh-singkat-tarif-parkir)
  - [Templat Rencana Solusi](#templat-rencana-solusi)
-- [Bagian D. Cara Penilaian](#bagian-d-cara-penilaian)
-- [Persiapan Sebelum Modul 1](#persiapan-sebelum-modul-1)
 
 # Tentang Modul Ini
 
