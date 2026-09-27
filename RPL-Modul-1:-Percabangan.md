@@ -1,4 +1,4 @@
-> Penjelasan sintaks lengkap: [Modul 1: Percabangan (reguler)](Modul-1:-Percabangan)
+> Penjelasan sintaks lengkap: [Modul 1: Percabangan (reguler)](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-1:-Percabangan)
 
 ## Daftar Isi
 - [Target Modul](#target-modul)
