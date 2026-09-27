@@ -1,4 +1,4 @@
-> Penjelasan algoritma lengkap: [Modul 4.2: Algoritma Sorting dan Searching (reguler)](Modul-4.2:-Algoritma-Sorting-dan-Searching)
+> Penjelasan algoritma lengkap: [Modul 4.2: Algoritma Sorting dan Searching (reguler)](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-4.2:-Algoritma-Sorting-dan-Searching)
 
 ## Daftar Isi
 - [Target Modul](#target-modul)
