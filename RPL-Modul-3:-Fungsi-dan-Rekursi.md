@@ -1,4 +1,4 @@
-> Penjelasan sintaks lengkap: [Modul 3: Fungsi dan Rekursi (reguler)](Modul-3:-Fungsi-dan-Rekursi)
+> Penjelasan sintaks lengkap: [Modul 3: Fungsi dan Rekursi (reguler)](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-3:-Fungsi-dan-Rekursi)
 
 ## Daftar Isi
 - [Target Modul](#target-modul)
