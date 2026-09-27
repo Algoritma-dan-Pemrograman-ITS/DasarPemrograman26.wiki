@@ -13,7 +13,6 @@
 - [Bagian C. Problem Solving Langkah demi Langkah](#bagian-c-problem-solving-langkah-demi-langkah)
  - [Tujuh Langkah Problem Solving](#tujuh-langkah-problem-solving)
  - [Contoh Singkat: Tarif Parkir](#contoh-singkat-tarif-parkir)
- - [Templat Rencana Solusi](#templat-rencana-solusi)
 
 # Tentang Modul Ini
 
@@ -227,31 +226,5 @@ int main()
     printf("%d\n", biaya);
     return 0;
 }
-```
-
-## Templat Rencana Solusi
-
-```
-RENCANA SOLUSI
-Nama/NRP :
-Soal     :
-
-1. Pemahaman soal (dengan kalimatku sendiri):
-
-2. Input / Keluaran / Batasan:
-   Input    :
-   Keluaran :
-   Batasan  :
-
-3. Contoh yang kukerjakan dengan tangan (minimal 1 buatan sendiri):
-
-4. Langkah solusi:
-   1.
-   2.
-   3.
-
-5. Data yang dibutuhkan (nama - tipe - keterangan):
-
-6. Rencana pengujian (input - jawaban benar - alasan dipilih):
 ```
 
