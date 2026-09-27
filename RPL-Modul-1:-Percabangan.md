@@ -8,7 +8,6 @@
 - [Investigate](#investigate)
 - [Modify](#modify)
 - [Make](#make)
-- [Daftar Periksa Akhir Modul](#daftar-periksa-akhir-modul)
 
 # Target Modul
 
