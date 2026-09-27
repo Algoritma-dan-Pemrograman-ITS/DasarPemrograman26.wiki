@@ -1,4 +1,4 @@
-> Penjelasan sintaks lengkap: [Modul 2: Perulangan, Array, dan String (reguler)](Modul-2:-Perulangan,-Array,-dan-String)
+> Penjelasan sintaks lengkap: [Modul 2: Perulangan, Array, dan String (reguler)](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-2:-Perulangan,-Array,-dan-String)
 
 ## Daftar Isi
 - [Target Modul](#target-modul)
