@@ -1,4 +1,4 @@
-> Penjelasan sintaks lengkap: [Modul 4.1: Pointer dan Struct (reguler)](Modul-4.1:-Pointer-dan-Struct)
+> Penjelasan sintaks lengkap: [Modul 4.1: Pointer dan Struct (reguler)](https://github.com/Algoritma-dan-Pemrograman-ITS/DasarPemrograman26/wiki/Modul-4.1:-Pointer-dan-Struct)
 
 ## Daftar Isi
 - [Target Modul](#target-modul)
