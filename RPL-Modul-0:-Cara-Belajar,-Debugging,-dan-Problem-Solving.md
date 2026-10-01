@@ -40,7 +40,7 @@ PRIMM (Sue Sentance dkk.) adalah lima tahap belajar: baca dan tebak dulu, baru m
 | **R**un | Jalankan persis seperti diberikan, bandingkan dengan tebakan | Jangan diubah dulu |
 | **I**nvestigate | Telusuri baris demi baris pakai teknik [Bagian B](#bagian-b-debugging-langkah-demi-langkah) | Setiap *bug* ditulis dengan [Format Laporan Bug](#format-laporan-bug) |
 | **M**odify | Ubah kode yang sudah berjalan agar melakukan hal baru | Satu perubahan -> *compile* -> jalankan -> periksa. Jangan ubah lima hal sekaligus |
-| **M**ake | Buat program sendiri dari awal | Wajib isi [Rencana Solusi](#templat-rencana-solusi) dulu, uji dengan kasus uji buatan sendiri |
+| **M**ake | Buat program sendiri dari awal | Wajib uji dulu dengan kasus uji buatan sendiri |
 
 Tiga tahap awal **bukan tahap yang boleh dilewati karena dianggap mudah** - di situlah pemahaman terbentuk.
 
