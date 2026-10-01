@@ -150,7 +150,7 @@ Sudah diuji: "1"->1, "4"->10, "10"->55, semua sesuai spesifikasi
 
 ## Memakai Debugger di IDE
 
-Menelusuri dengan tangan tetap wajib dilatih (itu yang dinilai), tetapi untuk program yang lebih panjang, *debugger* bawaan IDE mempercepat langkah 4. Konsepnya sama di semua IDE: **breakpoint** (titik henti), **step** (jalankan satu baris), dan **watch** (lihat isi variabel saat berhenti). *Compile* dulu dengan info debug (`-g`) - ketiga IDE di bawah sudah mengaturnya otomatis untuk mode *Debug*.
+Menelusuri dengan tangan tetap wajib dilatih, tetapi untuk program yang lebih panjang, *debugger* bawaan IDE mempercepat langkah 4. Konsepnya sama di semua IDE: **breakpoint** (titik henti), **step** (jalankan satu baris), dan **watch** (lihat isi variabel saat berhenti). *Compile* dulu dengan info debug (`-g`) - ketiga IDE di bawah sudah mengaturnya otomatis untuk mode *Debug*.
 
 **VS Code** (ekstensi *C/C++* dari Microsoft; ekstensi *Code Runner* saja tidak cukup untuk debug):
 1. Klik di kiri nomor baris untuk memasang *breakpoint* (titik merah).
