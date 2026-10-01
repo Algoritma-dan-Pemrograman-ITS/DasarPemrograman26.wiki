@@ -23,9 +23,8 @@ Modul 0 bukan materi sintaks, melainkan **cara belajar** yang dipakai sepanjang 
 | **A** | Cara membaca dan memahami kode sebelum menulis kode sendiri (PRIMM) | Modul 1 |
 | **B** | Cara mencari dan memperbaiki *bug* secara runtut | Modul 1 |
 | **C** | Cara memecahkan soal sebelum mulai mengetik kode | Modul 3 |
-| **D** | Cara asisten menilai pekerjaanmu | Modul 1-4 |
 
-**Cara memakai halaman ini:** baca Bagian A dan B sekarang, sebelum Modul 1. Bagian C boleh dibaca belakangan, tetapi paling lambat sebelum Modul 3. Bagian D dibaca kapan pun kamu ingin tahu kenapa nilaimu segitu.
+**Cara memakai halaman ini:** baca Bagian A dan B sekarang, sebelum Modul 1. Bagian C boleh dibaca belakangan, tetapi paling lambat sebelum Modul 3. 
 
 # Bagian A. Cara Belajar dengan PRIMM
 
