@@ -150,29 +150,91 @@ Sudah diuji: "1"->1, "4"->10, "10"->55, semua sesuai spesifikasi
 
 ## Memakai Debugger di IDE
 
-Menelusuri dengan tangan tetap wajib dilatih, tetapi untuk program yang lebih panjang, *debugger* bawaan IDE mempercepat langkah 4. Konsepnya sama di semua IDE: **breakpoint** (titik henti), **step** (jalankan satu baris), dan **watch** (lihat isi variabel saat berhenti). *Compile* dulu dengan info debug (`-g`) - ketiga IDE di bawah sudah mengaturnya otomatis untuk mode *Debug*.
+Menelusuri dengan tangan (seperti Langkah 4 di atas) tetap wajib dilatih, tapi untuk program yang lebih panjang, *debugger* bawaan IDE mempercepat proses itu. Tiga konsep dasarnya sama di semua IDE:
 
-**VS Code** (ekstensi *C/C++* dari Microsoft; ekstensi *Code Runner* saja tidak cukup untuk debug):
-1. Klik di kiri nomor baris untuk memasang *breakpoint* (titik merah).
-2. Tekan `F5`. Jika belum ada `launch.json`, pilih *C/C++ (GDB/LLDB)* -> *g++ build and debug active file*.
-3. Program berhenti di *breakpoint*. Panel *Variables* di kiri menampilkan isi variabel; panel *Watch* bisa menambah ekspresi sendiri.
-4. Tombol di atas: *Step Over* (`F10`, lompati satu baris/fungsi), *Step Into* (`F11`, masuk ke dalam fungsi), *Continue* (`F5`, lanjut sampai *breakpoint* berikutnya).
+- **Breakpoint** (titik henti): tanda di satu baris supaya program berhenti tepat **sebelum** baris itu dijalankan.
+- **Step**: menjalankan program selangkah demi selangkah (satu baris setiap kali ditekan) setelah program berhenti.
+- **Watch**: melihat isi variabel saat program sedang berhenti, tanpa perlu menambah/menghapus `printf`.
 
-**Code::Blocks** (sudah termasuk GDB):
-1. Klik di kiri nomor baris untuk memasang *breakpoint*.
-2. Menu *Debug* -> *Start* (atau `F8`).
-3. Jendela *Debugger* di bawah menampilkan *Call Stack*; klik kanan variabel di editor -> *Watch* untuk menambah ke jendela *Watches*.
-4. Menu *Debug* menyediakan *Next line* (`F7`, seperti *step over*), *Step into* (`Shift+F7`), *Continue* (`Ctrl+F7`).
+*Compile* dengan info *debug* (`-g`) dibutuhkan supaya debugger bisa membaca kode sumber - VS Code, Code::Blocks, dan Dev-C++ di bawah sudah mengaturnya otomatis untuk mode *Debug*, jadi biasanya tidak perlu diatur manual.
 
-**Dev-C++** (GDB bawaan):
-1. Pastikan proyek di-*compile* dalam mode *Debug* (mode ini sudah aktif secara bawaan pada kebanyakan instalasi).
-2. Klik di kiri nomor baris untuk memasang *breakpoint*, atau menu *Debug* -> *Toggle Breakpoint*.
-3. Menu *Execute* -> *Debug* (atau `F8`) untuk mulai; program berhenti di *breakpoint* pertama.
-4. Klik kanan pada variabel di kode -> *Add Watch* untuk menambahkannya ke panel *Watch*. Tombol *Next Step* dan *Step Into* di toolbar debug untuk maju baris demi baris.
+Kelas RPL dianjurkan memakai **VS Code** sebagai editor utama sepanjang semester (dan seterusnya di luar mata kuliah ini), sehingga langkahnya dijelaskan paling detail. Code::Blocks dan Dev-C++ memakai konsep yang sama persis, hanya beda nama tombol dan letak panel - lihat tabel padanan di bagian bawah.
 
-Debugger GUI **tidak menggantikan** tabel penelusuran di laporan bug - dipakai untuk *menemukan* baris penyebabnya lebih cepat, lalu tetap ditulis dalam [Format Laporan Bug](#format-laporan-bug) seperti biasa.
+### Contoh: Mencari Bug yang Sama Pakai Debugger
 
-Alat lain (khusus `gcc` di Linux/Mac/WSL, tidak wajib): **AddressSanitizer** (`gcc -g -fsanitize=address program.c -o program`, langsung menunjukkan baris penyebab akses memori di luar batas - berguna untuk Modul 2 dan 4.1) dan **gdb** lewat terminal (`break main`, `run`, `next`, `step`, `print namaVariabel`, `quit`).
+Pakai lagi kode dan *bug* dari Langkah 4 di atas (belum paham `for`? tidak masalah - cukup ikuti dulu bagaimana debugger berhenti dan menunjukkan nilai variabel, `for` dipelajari lengkap di modul tersendiri):
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    int n, total = 0;
+    scanf("%d", &n);
+
+    for (int i = 1; i < n; i++) {
+        total += i;
+    }
+
+    printf("%d\n", total);
+    return 0;
+}
+```
+
+1. Klik di *gutter* (lajur kosong di kiri nomor baris) pada baris `for (int i = 1; i < n; i++) {` untuk memasang *breakpoint* - titik merah akan muncul.
+2. Jalankan debugger (VS Code: tekan `F5`; Code::Blocks/Dev-C++: lihat langkah di bagian bawah).
+3. Masukkan `4` saat program minta *input*. Program berhenti tepat **sebelum** baris ber-*breakpoint* dijalankan untuk pertama kali.
+4. Buka panel variabel (VS Code: **Variables**; Code::Blocks/Dev-C++: **Watches**) - terlihat `n = 4`, `total = 0`, `i` belum terisi.
+5. Tekan **Step Over** berulang kali (VS Code: `F10`), sambil memperhatikan `i` dan `total` berubah tiap putaran:
+
+   | Step ke | `i` | `total` |
+   |---|---|---|
+   | 1 | 1 | 1 |
+   | 2 | 2 | 3 |
+   | 3 | 3 | 6 |
+
+6. Begitu program lompat keluar dari *loop* ke baris `printf`, `i` sudah `4` tapi `total` masih `6` - padahal jawaban benar `10`. Debugger langsung menunjukkan: iterasi untuk `i = 4` tidak pernah terjadi - persis temuan tabel penelusuran manual di Langkah 4, tapi didapat tanpa menambah dan menghapus baris `printf`.
+
+### Tombol dan Panel di VS Code
+
+Ekstensi *C/C++* dari Microsoft wajib terpasang (ekstensi *Code Runner* saja **tidak cukup** untuk debug, karena cuma menjalankan program tanpa debugger). Kalau belum ada `launch.json` saat pertama kali menekan `F5`, pilih *C/C++ (GDB/LLDB)* -> *g++ build and debug active file*.
+
+| Tombol | Shortcut | Fungsi |
+|---|---|---|
+| **Continue** | `F5` | Lanjutkan sampai *breakpoint* berikutnya, atau sampai program selesai kalau tidak ada lagi |
+| **Step Over** | `F10` | Jalankan satu baris. Kalau baris itu memanggil fungsi, fungsi dijalankan **utuh** tanpa masuk ke dalamnya |
+| **Step Into** | `F11` | Jalankan satu baris. Kalau baris itu memanggil fungsi, **masuk** ke baris pertama fungsi tersebut |
+| **Step Out** | `Shift+F11` | Selesaikan sisa fungsi yang sedang dimasuki, lalu berhenti lagi tepat setelah baris yang memanggilnya |
+| **Restart** | `Ctrl+Shift+F5` | Hentikan sesi lalu mulai ulang dari awal, tanpa menutup jendela debug |
+| **Stop** | `Shift+F5` | Hentikan sesi debug sepenuhnya |
+
+Aturan sederhana: pakai **Step Over** untuk fungsi yang **sudah kamu percaya benar** (misalnya `printf`, `scanf`), dan **Step Into** untuk fungsi buatan sendiri yang sedang dicurigai jadi sumber *bug*. Salah masuk (misalnya ke dalam `printf`)? Langsung tekan **Step Out**.
+
+Panel di sisi kanan muncul otomatis saat debug aktif:
+
+| Panel | Isinya |
+|---|---|
+| **Variables** | Variabel lokal yang aktif di fungsi tempat program berhenti, beserta nilainya saat ini - **otomatis**, tidak perlu ditambahkan manual |
+| **Watch** | Ekspresi yang kamu tambahkan sendiri lewat *+ Add Expression* (nama variabel, atau ekspresi seperti `total + i`) - untuk nilai yang tidak langsung ditampilkan panel Variables |
+| **Call Stack** | Fungsi yang sedang berjalan, dari yang paling dalam (teratas) sampai `main()` (biasanya paling bawah) - berguna kalau *bug* ada di fungsi yang dipanggil fungsi lain, atau untuk menelusuri rekursi |
+| **Breakpoints** | Semua *breakpoint* yang sudah dipasang di file ini, masing-masing bisa dicentang/dihilangkan sementara tanpa dihapus |
+
+### Code::Blocks & Dev-C++
+
+Konsepnya identik dengan VS Code - hanya nama tombol dan letak panelnya beda:
+
+| Konsep | VS Code | Code::Blocks | Dev-C++ |
+|---|---|---|---|
+| Mulai/lanjut sampai *breakpoint* berikutnya | Continue (`F5`) | Continue (`Ctrl+F7`) | Continue |
+| Jalankan satu baris, lompati isi fungsi | Step Over (`F10`) | Next line (`F7`) | Next Step |
+| Masuk ke dalam fungsi | Step Into (`F11`) | Step into (`Shift+F7`) | Step Into |
+| Keluar dari fungsi yang sedang dimasuki | Step Out (`Shift+F11`) | tekan *Next line* berulang sampai keluar (tidak ada tombol khusus) | sama seperti Code::Blocks |
+| Hentikan sesi debug | Stop (`Shift+F5`) | menu *Debug* -> *Stop debugger* | *Execute* -> *Stop Execution* |
+| Pasang *breakpoint* | klik *gutter* | klik *gutter* | klik *gutter*, atau *Debug* -> *Toggle Breakpoint* |
+| Lihat variabel lokal | panel **Variables** (otomatis) | jendela **Watches** (tambahkan manual: klik kanan variabel -> *Watch*) | panel **Watch** (klik kanan -> *Add Watch*) |
+| Lihat fungsi pemanggil | panel **Call Stack** | jendela **Call Stack** | jarang dipakai, cukup andalkan Watches |
+
+Debugger GUI dipakai hanya untuk *menemukan* baris penyebabnya lebih cepat.
 
 # Bagian C. Problem Solving Langkah demi Langkah
 
