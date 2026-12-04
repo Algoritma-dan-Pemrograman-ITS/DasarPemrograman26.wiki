@@ -94,6 +94,59 @@ If(R > L):
   4. Merge(L,R)
 ```
 
+Implementasi lengkap:
+```
+void merge(int arr[], int L, int M, int R) {
+    int n1 = M - L + 1;
+    int n2 = R - M;
+
+    int left[n1], right[n2];
+
+    // Menyalin data ke array sementara
+    for (int i = 0; i < n1; i++) left[i] = arr[L + i];
+    for (int j = 0; j < n2; j++) right[j] = arr[M + 1 + j];
+
+    int i = 0, j = 0, k = L;
+
+    // Menggabungkan kedua array secara terurut
+    while (i < n1 && j < n2) {
+        if (left[i] <= right[j]) {
+            arr[k] = left[i];
+            i++;
+        } else {
+            arr[k] = right[j];
+            j++;
+        }
+        k++;
+    }
+
+    // Menyalin sisa elemen array kiri
+    while (i < n1) {
+        arr[k] = left[i];
+        i++;
+        k++;
+    }
+
+    // Menyalin sisa elemen array kanan
+    while (j < n2) {
+        arr[k] = right[j];
+        j++;
+        k++;
+    }
+}
+
+void mergeSort(int arr[], int L, int R) {
+    if (L < R) {
+        int M = L + (R - L) / 2;
+
+        mergeSort(arr, L, M);
+        mergeSort(arr, M + 1, R);
+
+        merge(arr, L, M, R);
+    }
+}
+```
+
 **Penjelasan lebih detail dan contoh implementasi**: [https://www.interviewbit.com/tutorial/merge-sort-algorithm/](https://www.interviewbit.com/tutorial/merge-sort-algorithm/)
 
 Contoh alur rekursi untuk Merge Sort pada array dengan 8 elemen:
@@ -133,6 +186,41 @@ Partisi(L,R):
   6. Jika i masih kurang dari atau sama dengan R, kembali ke step 3. Jika tidak, lanjut ke step 7
   7. swap(arr[L],arr[storeIndex - 1])
   8. Return storeIndex - 1
+```
+
+Implementasi lengkap:
+
+```
+void swap(int *a, int *b) {
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+}
+
+int partition(int arr[], int L, int R) {
+    int pivot = arr[L];
+    int storeIndex = L + 1;
+
+    for (int i = L + 1; i <= R; i++) {
+        if (arr[i] < pivot) {
+            swap(&arr[i], &arr[storeIndex]);
+            storeIndex++;
+        }
+    }
+
+    swap(&arr[L], &arr[storeIndex - 1]);
+
+    return storeIndex - 1;
+}
+
+void quickSort(int arr[], int L, int R) {
+    if (L < R) {
+        int M = partition(arr, L, R);
+
+        quickSort(arr, L, M - 1);
+        quickSort(arr, M + 1, R);
+    }
+}
 ```
 
 Terkait proses partisi, terdapat berbagai cara dalam pemilihan pivot. Bisa saja menggunakan data paling kiri (seperti di atas), data paling kanan, atau data _random_, tergantung implementasi masing-masing.
