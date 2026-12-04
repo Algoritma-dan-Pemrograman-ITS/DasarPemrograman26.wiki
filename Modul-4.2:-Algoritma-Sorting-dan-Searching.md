@@ -95,7 +95,7 @@ If(R > L):
 ```
 
 Implementasi lengkap:
-```
+```c
 void merge(int arr[], int L, int M, int R) {
     int n1 = M - L + 1;
     int n2 = R - M;
@@ -190,7 +190,7 @@ Partisi(L,R):
 
 Implementasi lengkap:
 
-```
+```c
 void swap(int *a, int *b) {
     int temp = *a;
     *a = *b;
