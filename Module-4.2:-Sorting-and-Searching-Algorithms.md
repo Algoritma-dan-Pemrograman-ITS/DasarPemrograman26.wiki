@@ -94,6 +94,59 @@ If(R > L):
   4. Merge(L,R)
 ```
 
+Implementation:
+```c
+void merge(int arr[], int L, int M, int R) {
+    int n1 = M - L + 1;
+    int n2 = R - M;
+
+    int left[n1], right[n2];
+
+    // Copy the data to a temporary array
+    for (int i = 0; i < n1; i++) left[i] = arr[L + i];
+    for (int j = 0; j < n2; j++) right[j] = arr[M + 1 + j];
+
+    int i = 0, j = 0, k = L;
+
+    // Combining two array
+    while (i < n1 && j < n2) {
+        if (left[i] <= right[j]) {
+            arr[k] = left[i];
+            i++;
+        } else {
+            arr[k] = right[j];
+            j++;
+        }
+        k++;
+    }
+
+    // Copying the rest of the left array
+    while (i < n1) {
+        arr[k] = left[i];
+        i++;
+        k++;
+    }
+
+    // Copying the rest of the right array
+    while (j < n2) {
+        arr[k] = right[j];
+        j++;
+        k++;
+    }
+}
+
+void mergeSort(int arr[], int L, int R) {
+    if (L < R) {
+        int M = L + (R - L) / 2;
+
+        mergeSort(arr, L, M);
+        mergeSort(arr, M + 1, R);
+
+        merge(arr, L, M, R);
+    }
+}
+```
+
 **More detailed explanation and implementation**: [https://www.interviewbit.com/tutorial/merge-sort-algorithm/](https://www.interviewbit.com/tutorial/merge-sort-algorithm/)
 
 Example of a recursion flow for Merge Sort on an 8-element array:
@@ -133,6 +186,40 @@ Partition(L,R):
   6. If i is still less than or equal to R, go back to Step 3. Otherwise, continue to Step 7
   7. swap(arr[L],arr[storeIndex - 1])
   8. Return storeIndex - 1
+```
+
+Implementation:
+```c
+void swap(int *a, int *b) {
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+}
+
+int partition(int arr[], int L, int R) {
+    int pivot = arr[L];
+    int storeIndex = L + 1;
+
+    for (int i = L + 1; i <= R; i++) {
+        if (arr[i] < pivot) {
+            swap(&arr[i], &arr[storeIndex]);
+            storeIndex++;
+        }
+    }
+
+    swap(&arr[L], &arr[storeIndex - 1]);
+
+    return storeIndex - 1;
+}
+
+void quickSort(int arr[], int L, int R) {
+    if (L < R) {
+        int M = partition(arr, L, R);
+
+        quickSort(arr, L, M - 1);
+        quickSort(arr, M + 1, R);
+    }
+}
 ```
 
 Regarding the partitioning process, there are various ways of selecting pivots. It is possible to use leftmost data (as demonstrated above), rightmost data, or random data, depending on the implementation you think is best.
